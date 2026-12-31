@@ -33,7 +33,7 @@ Do this when they ask you to post, write up or journal something.
 5. **Commit and push.** Use `author` from `journal.toml` if it is set: `git commit --author="..."`.
    Message: `Journal: <title>`. Push to `main` if your session allows it, or otherwise to your `claude/` branch,
    which is added to `main` automatically. Don't open a pull request for an entry.
-6. **Give them the link:** `https://<owner>.github.io/<repository>/entries/<file name without .md>.html`.
+6. **Give them the link:** `https://learning.alwynvanwyk.co.za/entries/<file name without .md>.html`.
    Say it takes a minute or two to appear. If you can see the Actions run, confirm that it worked.
 
 ## What must never go in
